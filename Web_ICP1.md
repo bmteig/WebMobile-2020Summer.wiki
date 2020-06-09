@@ -14,7 +14,7 @@ Next, I edited the README file for the repo.
 I then created this Wiki page using the browser editor.
 ![Wiki Creation](https://user-images.githubusercontent.com/39749061/84200314-21e3f980-aa6c-11ea-8359-ceb3c5005c39.PNG)
 ## Forks, Branches, Pulls, and Issues
-I chose to fork the repository at https://github.com/angular/angular. I then branched it ("test" branch), added a dummy text file, created an issue, and submitted a pull request. It was then synced back to my forked repo.
+I chose to fork the repository at https://github.com/angular/angular. I then branched it ("test" branch), added a dummy text file, created an issue, and submitted a pull request. It was then synced back to my forked repo when I merged the pull request. 
 ![Fork](https://user-images.githubusercontent.com/39749061/84200338-31fbd900-aa6c-11ea-8c8d-b2d72aa46f03.PNG)
 
 **Fork**
