@@ -4,6 +4,11 @@ In this ICP, I learned how to utilize the GitHub Desktop app. I had used the web
 ## Creating a Repository
 I first created this repository (WebMobile-2020Summer). I will be using this repository for all files related to this course. I also stored a screenshot to show that Webstorm was downloaded. This and other images were later moved to the Documentation folder that was created.
 ![RepositoryCreation](https://user-images.githubusercontent.com/39749061/84200179-e9dcb680-aa6b-11ea-94c7-24879f296d33.PNG)
+**Repository Creation**
+
+![WebStorm Proof](https://user-images.githubusercontent.com/39749061/84204403-bfd9c300-aa70-11ea-9a84-48579f8ce3ca.PNG)
+**Webstorm Installation**
+
 ## HTML file creation
 I then created the index.html file using Webstorm and stored it in the Source folder. \
 ![Index Creation](https://user-images.githubusercontent.com/39749061/84200273-15f83780-aa6c-11ea-9dfa-ac874518aa86.PNG)
